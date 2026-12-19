@@ -74,5 +74,5 @@ Project_2D_Plateformer_GameJam/
 
 ## Équipe
 
-- [@Lileur](https://github.com/Lileur)
-- [@Mathieu Jin]
+- [@Lileur](https://github.com/Lileur) : Développement des scripts et création du game design
+- [@Mathieu Jin] : Création de l'intégralité des assets
